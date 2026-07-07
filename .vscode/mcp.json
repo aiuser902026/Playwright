@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "microsoft/playwright-mcp": {
+      "type": "stdio",
+      "command": "infinity-mcp-protect",
+      "args": [
+        "npx",
+        "@playwright/mcp@latest"
+      ]
+    }
+  },
+  "inputs": []
+}
